@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MTProto Proxy Tool</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrapper">
+  <div class="grid">
+    <!-- GENERATOR -->
+    <div class="card">
+      <h2>Generator</h2>
+      <input id="server" class="input" placeholder="Server (IP or domain)">
+      <input id="port" class="input" placeholder="Port (1-65535)">
+      <input id="secret" class="input" placeholder="Secret (hex)">
+      <input id="domain" class="input" placeholder="Fake-TLS domain (optional)">
+      <button class="btn" id="generateBtn">Generate</button>
+      <div id="links"></div>
+    </div>
+
+    <!-- PARSER -->
+    <div class="card">
+      <h2>Parser</h2>
+      <input id="parseInput" class="input" placeholder="Paste link here">
+      <div class="output">
+        <div><span class="label">Server:</span> <span id="o_server"></span></div>
+        <div><span class="label">Port:</span> <span id="o_port"></span></div>
+        <div><span class="label">Secret:</span> <span id="o_secret"></span></div>
+        <div><span class="label">Type:</span> <span id="o_type"></span></div>
+        <div><span class="label">Domain:</span> <span id="o_domain"></span></div>
+        <div class="tooltip">?
+          <span>dd = Secure, ee = FakeTLS, 7 = FakeTLS base64</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+<script src="js/main.js"></script>
+</body>
+</html>
